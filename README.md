@@ -1,9 +1,22 @@
+重要通知：[即将发布全新功能强大的云托管平台](https://github.com/Usagi-org/ai-goofish-monitor/issues/547)
+
+云平台不会占用大家闲鱼账号，能实现秒级 **商品上新监控** / **价格变动监控** / **定向卖家监控** / **多渠道通知** / **大模型+决策模型 AI研判** / **强制私聊卖家** / **一键跳转下单** 等功能。
+
+目前正在积极准备内测中，未来很快会向大家开放体验。
+基于强大的云平台能力，平台支持海量关键词实时监控，提供 API 接入，欢迎有意进行商业合作的用户联系我洽谈。
+
+邮箱 **dingyufei615@qq.com**  **52067x@gmail.com**
+或联系团队技术人员微信
+
+<img width="222" height="300" alt="e95fd2d9d9e47954f7ddfeb6c2f265bd" src="https://github.com/user-attachments/assets/104ba05d-f71b-4267-b0d4-b11517195ce6" />
+
+
+
 # 闲鱼智能监控系统
 
 [中文] ｜ [English](README_EN.md)
 
 基于 Playwright 和 AI 的闲鱼多任务实时监控，提供完整的 Web 管理界面。
-
 
 ## 核心特性
 
